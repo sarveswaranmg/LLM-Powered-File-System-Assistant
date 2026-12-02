@@ -1,0 +1,8 @@
+Fatima Ali | QA Automation Engineer
+===================================
+Email: fatima.ali@example.test
+Location: Kochi, India
+Summary: QA engineer with experience in test automation and release quality.
+Skills: Python, Playwright, Selenium, pytest, API testing, GitHub Actions.
+Experience: QA Engineer at Meadow Software (2022-2025). Built regression suites and API test coverage.
+Education: B.Tech Information Technology, Sample Engineering College, 2022.

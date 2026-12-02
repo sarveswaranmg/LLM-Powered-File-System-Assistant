@@ -1,0 +1,8 @@
+Michael Chen | Frontend Developer
+=================================
+Email: michael.chen@example.test
+Location: Remote
+Summary: Frontend developer with 4 years building accessible web applications.
+Skills: JavaScript, TypeScript, React, Next.js, HTML, CSS, Jest.
+Experience: UI Engineer at Pixel Harbor (2021-2025). Delivered reusable components and improved page performance.
+Education: B.S. Information Systems, Fictional State University, 2021.
